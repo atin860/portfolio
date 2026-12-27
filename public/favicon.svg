@@ -1,20 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="asBorderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
+    <linearGradient id="asTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16233F" />
+      <stop offset="1" stop-color="#0A1020" />
+    </linearGradient>
+    <linearGradient id="asBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA" />
+      <stop offset="1" stop-color="#2563EB" />
     </linearGradient>
   </defs>
-
-  <rect width="512" height="512" rx="120" fill="#000000" />
-  <rect x="8" y="8" width="496" height="496" rx="112" fill="none" stroke="url(#asBorderGlow)" stroke-width="4" />
-
-  <g fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
-    <!-- A Left Leg -->
-    <path d="M 195 90 L 105 390" />
-    <!-- A Crossbar -->
-    <path d="M 150 240 L 240 240" />
-    <!-- Apex Right Leg into Integrated S Ribbon -->
-    <path d="M 195 90 L 285 390 C 345 390 395 345 395 285 C 395 220 330 220 310 190 C 275 140 330 85 400 120" />
-  </g>
+  <rect width="512" height="512" rx="116" fill="url(#asTile)" />
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M150 146H202L288 366H234L217 320H135L118 366H64ZM176 208L151 276H201Z" />
+  <path fill="none" stroke="url(#asBlue)" stroke-width="48" d="M436 170H336A40 40 0 0 0 296 210V216A40 40 0 0 0 336 256H384A40 40 0 0 1 424 296V302A40 40 0 0 1 384 342H304" />
 </svg>
